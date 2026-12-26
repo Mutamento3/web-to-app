@@ -4,40 +4,27 @@
 
 <div align="center">
 
-**Build Android apps from web projects**
+### Turn websites into Android apps
 
-Start with a URL or local files. Preview, sign and share the APK right from your phone.
-
-**English** · [简体中文](.github/docs/README_CN.md)
+Enter a URL or import local files. Preview, sign and share your APK on your phone.
 
 <p align="center">
-  <a href="https://github.com/shiaho777/web-to-app/stargazers">
-    <img src="https://img.shields.io/github/stars/shiaho777/web-to-app?style=for-the-badge" height="19" alt="Stars">
-  </a>
-  <a href="https://github.com/shiaho777/web-to-app/network/members">
-    <img src="https://img.shields.io/github/forks/shiaho777/web-to-app?style=for-the-badge" height="19" alt="Forks">
-  </a>
-  <a href="https://github.com/shiaho777/web-to-app/actions/workflows/android-ci.yml">
-    <img src="https://img.shields.io/github/actions/workflow/status/shiaho777/web-to-app/android-ci.yml?branch=main&style=for-the-badge&label=CI" height="19" alt="Android CI">
-  </a>
-  <a href="https://shiaho777.github.io/web-to-app/">
-    <img src="https://img.shields.io/badge/docs-online-blue?style=for-the-badge" height="19" alt="Documentation">
-  </a>
-  <a href="https://github.com/shiaho777/web-to-app/releases/latest">
-    <img src="https://img.shields.io/github/v/release/shiaho777/web-to-app?style=for-the-badge" height="19" alt="Latest Version">
-  </a>
-  <a href="https://github.com/shiaho777/web-to-app/releases">
-    <img src="https://img.shields.io/badge/Android-7.0%2B-3DDC84?style=for-the-badge&logo=android&logoColor=white" height="19" alt="Android 7.0+">
-  </a>
-  <a href="LICENSE">
-    <img src="https://img.shields.io/badge/License-Unlicense-blue?style=for-the-badge" height="19" alt="License: Unlicense">
-  </a>
+  <a href=".github/docs/README_CN.md"><img src=".github/assets/readme/languages.svg" width="22" height="22" align="absmiddle" alt="切换至简体中文"></a>&nbsp; <b>English &nbsp;·&nbsp; <a href=".github/docs/README_CN.md">简体中文</a></b>
 </p>
 
 <p align="center">
-  <a href="https://trendshift.io/repositories/22597?utm_source=repository-badge&utm_medium=badge&utm_campaign=badge-repository-22597" target="_blank" rel="noopener noreferrer">
-    <img src="https://trendshift.io/api/badge/repositories/22597" alt="shiaho777%2Fweb-to-app | Trendshift" width="250" height="55">
-  </a>
+  <a href="https://github.com/shiaho777/web-to-app/stargazers"><img src="https://img.shields.io/github/stars/shiaho777/web-to-app?style=flat&logo=github" width="94" alt="Stars"></a>
+  <a href="https://github.com/shiaho777/web-to-app/network/members"><img src="https://img.shields.io/github/forks/shiaho777/web-to-app?style=flat" width="75" alt="Forks"></a>
+  <a href="https://github.com/shiaho777/web-to-app/actions/workflows/android-ci.yml"><img src="https://img.shields.io/github/actions/workflow/status/shiaho777/web-to-app/android-ci.yml?branch=main&style=flat&label=CI" width="78" alt="Android CI"></a>
+  <a href="https://shiaho777.github.io/web-to-app/"><img src="https://img.shields.io/badge/docs-online-blue?style=flat" width="81" alt="Documentation"></a>
+  <a href="https://github.com/shiaho777/web-to-app/releases/latest"><img src="https://img.shields.io/github/v/release/shiaho777/web-to-app?style=flat" width="98" alt="Latest Version"></a>
+  <a href="https://github.com/shiaho777/web-to-app/releases"><img src="https://img.shields.io/badge/Android-7.0%2B-3DDC84?style=flat&logo=android&logoColor=white" width="112" alt="Android 7.0+"></a>
+  <a href="LICENSE"><img src="https://img.shields.io/badge/License-Unlicense-blue?style=flat" width="119" alt="License: Unlicense"></a>
+</p>
+
+<p align="center">
+  <a href="https://trendshift.io/repositories/22597?utm_source=repository-badge&utm_medium=badge&utm_campaign=badge-repository-22597"><img src="https://trendshift.io/api/badge/repositories/22597" width="338" alt="GitHub Trending · Repository of the Day"></a>
+  <a href="https://trendshift.io/repositories/22597?utm_source=trendshift-badge&utm_medium=badge&utm_campaign=badge-trendshift-22597"><img src="https://trendshift.io/api/badge/trendshift/repositories/22597/weekly?language=Kotlin" width="338" alt="Trendshift · Kotlin Repository of the Week"></a>
 </p>
 
 <p align="center">
@@ -46,8 +33,8 @@ Start with a URL or local files. Preview, sign and share the APK right from your
 </p>
 
 <p align="center">
-  <a href="https://shiaho777.github.io/web-to-app/"><img src=".github/assets/readme/guide.svg" width="23" height="23" align="absmiddle" alt="">&nbsp;<b>User&nbsp;guide</b></a> &nbsp; &nbsp;
-  <a href="https://shiaho777.github.io/web-to-app/guide/faq"><img src=".github/assets/readme/help.svg" width="23" height="23" align="absmiddle" alt="">&nbsp;<b>FAQ</b></a> &nbsp; &nbsp;
+  <a href="https://shiaho777.github.io/web-to-app/"><img src=".github/assets/readme/guide.svg" width="23" height="23" align="absmiddle" alt="">&nbsp;<b>User&nbsp;guide</b></a> &nbsp;
+  <a href="https://shiaho777.github.io/web-to-app/guide/faq"><img src=".github/assets/readme/help.svg" width="23" height="23" align="absmiddle" alt="">&nbsp;<b>FAQ</b></a> &nbsp;
   <a href="https://shiaho777.github.io/web-to-app/developer/"><img src=".github/assets/readme/code.svg" width="23" height="23" align="absmiddle" alt="">&nbsp;<b>Developer&nbsp;docs</b></a>
 </p>
 

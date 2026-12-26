@@ -4,40 +4,27 @@
 
 <div align="center">
 
-**在手机上把 Web 项目做成 Android 应用**
+### 把网站打包成 Android 应用
 
-输入网址或导入本地项目，预览后即可签名、安装和分享 APK。无需电脑或远程构建服务器。
-
-[English](../../README.md) · **简体中文**
+输入网址或导入本地项目，在手机上预览应用、签名并分享 APK，无需电脑。
 
 <p align="center">
-  <a href="https://github.com/shiaho777/web-to-app/stargazers">
-    <img src="https://img.shields.io/github/stars/shiaho777/web-to-app?style=for-the-badge" height="19" alt="Stars">
-  </a>
-  <a href="https://github.com/shiaho777/web-to-app/network/members">
-    <img src="https://img.shields.io/github/forks/shiaho777/web-to-app?style=for-the-badge" height="19" alt="Forks">
-  </a>
-  <a href="https://github.com/shiaho777/web-to-app/actions/workflows/android-ci.yml">
-    <img src="https://img.shields.io/github/actions/workflow/status/shiaho777/web-to-app/android-ci.yml?branch=main&style=for-the-badge&label=CI" height="19" alt="Android CI">
-  </a>
-  <a href="https://shiaho777.github.io/web-to-app/zh/">
-    <img src="https://img.shields.io/badge/docs-online-blue?style=for-the-badge" height="19" alt="文档站点">
-  </a>
-  <a href="https://github.com/shiaho777/web-to-app/releases/latest">
-    <img src="https://img.shields.io/github/v/release/shiaho777/web-to-app?style=for-the-badge" height="19" alt="最新版本">
-  </a>
-  <a href="https://github.com/shiaho777/web-to-app/releases">
-    <img src="https://img.shields.io/badge/Android-7.0%2B-3DDC84?style=for-the-badge&logo=android&logoColor=white" height="19" alt="Android 7.0+">
-  </a>
-  <a href="../../LICENSE">
-    <img src="https://img.shields.io/badge/License-Unlicense-blue?style=for-the-badge" height="19" alt="License: Unlicense">
-  </a>
+  <a href="../../README.md"><img src="../assets/readme/languages.svg" width="22" height="22" align="absmiddle" alt="Switch to English"></a>&nbsp; <b><a href="../../README.md">English</a> &nbsp;·&nbsp; 简体中文</b>
 </p>
 
 <p align="center">
-  <a href="https://trendshift.io/repositories/22597?utm_source=trendshift-badge&utm_medium=badge&utm_campaign=badge-trendshift-22597" target="_blank" rel="noopener noreferrer">
-    <img src="https://trendshift.io/api/badge/trendshift/repositories/22597/weekly?language=Kotlin" alt="shiaho777%2Fweb-to-app | Trendshift" width="250" height="55">
-  </a>
+  <a href="https://github.com/shiaho777/web-to-app/stargazers"><img src="https://img.shields.io/github/stars/shiaho777/web-to-app?style=flat&logo=github" width="94" alt="Stars"></a>
+  <a href="https://github.com/shiaho777/web-to-app/network/members"><img src="https://img.shields.io/github/forks/shiaho777/web-to-app?style=flat" width="75" alt="Forks"></a>
+  <a href="https://github.com/shiaho777/web-to-app/actions/workflows/android-ci.yml"><img src="https://img.shields.io/github/actions/workflow/status/shiaho777/web-to-app/android-ci.yml?branch=main&style=flat&label=CI" width="78" alt="Android CI"></a>
+  <a href="https://shiaho777.github.io/web-to-app/zh/"><img src="https://img.shields.io/badge/docs-online-blue?style=flat" width="81" alt="文档站点"></a>
+  <a href="https://github.com/shiaho777/web-to-app/releases/latest"><img src="https://img.shields.io/github/v/release/shiaho777/web-to-app?style=flat" width="98" alt="最新版本"></a>
+  <a href="https://github.com/shiaho777/web-to-app/releases"><img src="https://img.shields.io/badge/Android-7.0%2B-3DDC84?style=flat&logo=android&logoColor=white" width="112" alt="Android 7.0+"></a>
+  <a href="../../LICENSE"><img src="https://img.shields.io/badge/License-Unlicense-blue?style=flat" width="119" alt="License: Unlicense"></a>
+</p>
+
+<p align="center">
+  <a href="https://trendshift.io/repositories/22597?utm_source=repository-badge&utm_medium=badge&utm_campaign=badge-repository-22597"><img src="https://trendshift.io/api/badge/repositories/22597" width="338" alt="GitHub Trending 日榜"></a>
+  <a href="https://trendshift.io/repositories/22597?utm_source=trendshift-badge&utm_medium=badge&utm_campaign=badge-trendshift-22597"><img src="https://trendshift.io/api/badge/trendshift/repositories/22597/weekly?language=Kotlin" width="338" alt="Trendshift Kotlin 周榜"></a>
 </p>
 
 <p align="center">
@@ -46,8 +33,8 @@
 </p>
 
 <p align="center">
-  <a href="https://shiaho777.github.io/web-to-app/zh/"><img src="../assets/readme/guide.svg" width="23" height="23" align="absmiddle" alt="">&nbsp;<b>使用文档</b></a> &nbsp; &nbsp;
-  <a href="https://shiaho777.github.io/web-to-app/zh/guide/faq"><img src="../assets/readme/help.svg" width="23" height="23" align="absmiddle" alt="">&nbsp;<b>常见问题</b></a> &nbsp; &nbsp;
+  <a href="https://shiaho777.github.io/web-to-app/zh/"><img src="../assets/readme/guide.svg" width="23" height="23" align="absmiddle" alt="">&nbsp;<b>使用文档</b></a> &nbsp;
+  <a href="https://shiaho777.github.io/web-to-app/zh/guide/faq"><img src="../assets/readme/help.svg" width="23" height="23" align="absmiddle" alt="">&nbsp;<b>常见问题</b></a> &nbsp;
   <a href="https://shiaho777.github.io/web-to-app/zh/developer/"><img src="../assets/readme/code.svg" width="23" height="23" align="absmiddle" alt="">&nbsp;<b>开发者文档</b></a>
 </p>
 
